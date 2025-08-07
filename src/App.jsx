@@ -1,8 +1,8 @@
-import Home from "./Home/Home"
+import Expense from '../src/components/Expense/Expense'
 
 function App() {
   return (
-    <Home />
+    <Expense />
   )
 }
 

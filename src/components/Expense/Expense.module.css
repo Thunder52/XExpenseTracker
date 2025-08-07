@@ -21,3 +21,20 @@
     display: flex;
     justify-content: space-between;
 }
+
+@media screen and (max-width: 768px) {
+  .expenseContainer {
+    flex-direction: column;
+    padding: 15px;
+    height: 100%;
+  }
+
+  .transactionConatiner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+}

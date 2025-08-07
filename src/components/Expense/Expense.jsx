@@ -107,7 +107,7 @@ const Expense = () => {
           color={"#9DFF5B"}
           buttonStyle={"linear-gradient(90deg, #B5DC52, #89E148)"}
           money={balance}
-          buttonTitle={"+ Add income"}
+          buttonTitle={"+ Add Income"}
           description={"Wallet Balance"}
           handler={handleOpenbalance}
         />

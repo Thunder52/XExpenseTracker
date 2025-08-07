@@ -14,7 +14,7 @@ const Card = ({  money,
           <h2 className={styles.label}>
             {description}: <span style={{ color }}>₹{money}</span>
           </h2>
-          <button onClick={handler}
+          <button type='button' onClick={handler}
             style={{ background: buttonStyle }}
             className={styles.actionBtn}
           >
